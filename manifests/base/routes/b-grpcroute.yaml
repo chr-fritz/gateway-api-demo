@@ -1,0 +1,14 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: GRPCRoute
+metadata:
+  name: b
+  namespace: demo
+spec:
+  parentRefs:
+    - name: demo
+  hostnames:
+    - b.demo.local
+  rules:
+    - backendRefs:
+        - name: echo-b-v1
+          port: 3000

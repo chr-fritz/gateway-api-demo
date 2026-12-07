@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: demo-realm
+  namespace: keycloak
+data:
+  demo-realm.json: |
+    {
+      "realm": "demo",
+      "enabled": true,
+      "accessTokenLifespan": 3600,
+      "clients": [
+        {
+          "clientId": "demo-cli",
+          "enabled": true,
+          "publicClient": false,
+          "secret": "demo-cli-secret",
+          "standardFlowEnabled": false,
+          "directAccessGrantsEnabled": false,
+          "serviceAccountsEnabled": true
+        }
+      ]
+    }
