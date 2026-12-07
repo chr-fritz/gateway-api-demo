@@ -1,0 +1,4 @@
+# The scripts source lib.sh next to themselves, the tests source paths relative to the repository root.
+external-sources=true
+source-path=SCRIPTDIR
+source-path=SCRIPTDIR/..
